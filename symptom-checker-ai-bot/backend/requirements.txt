@@ -1,0 +1,17 @@
+flask
+flask-cors
+python-dotenv
+requests
+beautifulsoup4
+readability-lxml
+trafilatura
+transformers==4.43.3
+datasets
+torch
+accelerate
+peft
+# Uncomment on Linux/mac if you want 8-bit loading; skip on Windows
+# bitsandbytes
+langchain
+sentence-transformers
+faiss-cpu
